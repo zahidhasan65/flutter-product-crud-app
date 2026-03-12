@@ -1,17 +1,19 @@
-// "id": 1772209062069,
-// "ProductName": "Pen",
-// "ProductCode": 555,
-// "Img": "test.png",
-// "Qty": 5,
-// "UnitPrice": 10,
-//  "TotalPrice": 5
-class Product {
- late int id;
- late String name;
- late int code;
- late String url;
- late int unit_price;
- late int total_price;
- late int qty;
+// "_id": "69b168e25343ab6221809edf",
+// "ProductName": "76",
+// "ProductCode": "76",
+// "Img": "65",
+// "UnitPrice": "76",
+// "Qty": "56",
+// "TotalPrice": "4256",
+// "CreatedDate": "2026-03-05T23:48:43.186Z"
 
+class Product {
+  late String id;
+  late String name;
+  late String code;
+  late String url;
+  late String qty;
+  late String unit_price;
+  late int totalPrice;
+  late String createDate;
 }
